@@ -7,7 +7,7 @@ Welcome to the pandas wiki!
 **df.sample(10)** #Get Sample of 10 rows from pandas data frame
 
 ### Adding columns
-```
+```python
 df = pd.DataFrame({"A": [1,2,3],"B": [2,4,8]})
 
 df["C"] = [1,2,3]
@@ -18,7 +18,7 @@ df
 
 ### Selecting columns of certain datatypes
 
-```
+```python
 df = pd.DataFrame({'col1':[1,2,3,4,5], 'col2':list('abcab'),  'col3':list('ababb')})
 object_columns = df.select_dtypes(include=['object']).columns
 ```
