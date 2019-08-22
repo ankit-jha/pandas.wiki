@@ -4,7 +4,11 @@ Welcome to the pandas wiki!
 
 **Press shift + tab + tab to get Help in a Jupyter Notebook**
 
-**df.sample(10)** #Get Sample of 10 rows from pandas data frame
+### Get sample of 10 rows from a pandas data frame
+
+```python
+df.sample(10) 
+```
 
 ### Adding columns
 ```python
