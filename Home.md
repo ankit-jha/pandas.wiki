@@ -26,3 +26,11 @@ df
 df = pd.DataFrame({'col1':[1,2,3,4,5], 'col2':list('abcab'),  'col3':list('ababb')})
 object_columns = df.select_dtypes(include=['object']).columns
 ```
+
+### Selecting rows having missing values
+
+```python
+import numpy as np
+df = pd.DataFrame({'col1':[1,2,3,4,np.NaN], 'col2':list('abcab'),  'col3':list('ababa')})
+df[df.isnull().any(axis=1)]
+```
