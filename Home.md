@@ -20,6 +20,19 @@ df = df.assign(E=[1,2,3])
 df
 ```
 
+### Removing columns
+
+#### Single Column
+```python
+df = pd.DataFrame({"A": [1,2,3],"B": [2,4,8], "C": [5,4,8]})
+df[df.columns.drop('B')]
+```
+#### Multiple Column
+```python
+df = pd.DataFrame({"A": [1,2,3],"B": [2,4,8], "C": [5,4,8]})
+df.drop(['B', 'C'], axis=1)
+```
+
 ### Selecting columns of certain datatypes
 
 ```python
