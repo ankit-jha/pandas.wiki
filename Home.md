@@ -33,14 +33,16 @@ df = pd.DataFrame({"A": [1,2,3],"B": [2,4,8], "C": [5,4,8]})
 df.drop(['B', 'C'], axis=1)
 ```
 
-### Selecting columns of certain datatypes
+### Selecting columns
+
+#### Selecting columns of certain datatypes
 
 ```python
 df = pd.DataFrame({'col1':[1,2,3,4,5], 'col2':list('abcab'),  'col3':list('ababb')})
 object_columns = df.select_dtypes(include=['object']).columns
 ```
 
-### Selecting rows having missing values
+#### Selecting rows having missing values
 
 ```python
 import numpy as np
@@ -58,4 +60,14 @@ df = pd.DataFrame([[1, 2], [4, 5], [7, 8]],
 	columns=['max_speed', 'shield'])
 
 df[~df.index.str.endswith('cobra')]
+```
+
+#### Removing rows ending with certain string
+
+```python
+df = pd.DataFrame([[1, 2], [4, 5], [7, 8]],
+        index=['cobra', 'cobraking', 'sidewinder'],
+	columns=['max_speed', 'shield'])
+
+df[~df.index.str.startswith('cobra')]
 ```
