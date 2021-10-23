@@ -71,3 +71,12 @@ df = pd.DataFrame([[1, 2], [4, 5], [7, 8]],
 
 df[~df.index.str.startswith('cobra')]
 ```
+
+### Pivoting Tables
+
+#### Changing rows to columns
+
+```python
+df = pd.DataFrame({"A": [1,2,3],"B": [2,4,8], "C": [5,4,8]})
+df.pivot_table(columns=df.index)
+```
