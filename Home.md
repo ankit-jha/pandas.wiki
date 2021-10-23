@@ -47,3 +47,15 @@ import numpy as np
 df = pd.DataFrame({'col1':[1,2,3,4,np.NaN], 'col2':list('abcab'),  'col3':list('ababa')})
 df[df.isnull().any(axis=1)]
 ```
+
+### Removing rows
+
+#### Removing rows ending with certain string
+
+```python
+df = pd.DataFrame([[1, 2], [4, 5], [7, 8]],
+        index=['cobra', 'kingcobra', 'sidewinder'],
+	columns=['max_speed', 'shield'])
+
+df[~df.index.str.endswith('cobra')]
+```
