@@ -11,6 +11,8 @@ df.sample(10)
 ```
 
 ### Adding columns
+
+#### Single Column
 ```python
 df = pd.DataFrame({"A": [1,2,3],"B": [2,4,8]})
 
@@ -19,6 +21,17 @@ df.loc[:, "D"] = [1,2,3]
 df = df.assign(E=[1,2,3])
 df
 ```
+
+#### Multiple Column With Repeated values
+```python
+new_cols = ["temp", "animal"]
+new_vals = [13 , 'dogs']
+# Map new columns as keys and new values as values
+col_val_mapping = dict(zip(new_cols, new_vals))
+# Unpack new column/new value pairs and assign them to the data frame
+df = df.assign(**col_val_mapping)
+```
+
 
 ### Removing columns
 
