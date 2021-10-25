@@ -75,7 +75,7 @@ df = pd.DataFrame([[1, 2], [4, 5], [7, 8]],
 df[~df.index.str.endswith('cobra')]
 ```
 
-#### Removing rows ending with certain string
+#### Removing rows starting with certain string
 
 ```python
 df = pd.DataFrame([[1, 2], [4, 5], [7, 8]],
