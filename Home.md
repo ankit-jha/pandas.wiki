@@ -85,6 +85,8 @@ df = pd.DataFrame([[1, 2], [4, 5], [7, 8]],
 df[~df.index.str.startswith('cobra')]
 ```
 
+### Selecting rows
+
 ### Pivoting Tables
 
 #### Changing rows to columns
