@@ -55,17 +55,9 @@ df = pd.DataFrame({'col1':[1,2,3,4,5], 'col2':list('abcab'),  'col3':list('ababb
 object_columns = df.select_dtypes(include=['object']).columns
 ```
 
-#### Selecting rows having missing values
-
-```python
-import numpy as np
-df = pd.DataFrame({'col1':[1,2,3,4,np.NaN], 'col2':list('abcab'),  'col3':list('ababa')})
-df[df.isnull().any(axis=1)]
-```
-
 ### Removing rows
 
-#### Removing rows ending with certain string
+#### Removing rows ending with certain index string
 
 ```python
 df = pd.DataFrame([[1, 2], [4, 5], [7, 8]],
@@ -75,7 +67,7 @@ df = pd.DataFrame([[1, 2], [4, 5], [7, 8]],
 df[~df.index.str.endswith('cobra')]
 ```
 
-#### Removing rows starting with certain string
+#### Removing rows starting with certain index string
 
 ```python
 df = pd.DataFrame([[1, 2], [4, 5], [7, 8]],
@@ -86,6 +78,14 @@ df[~df.index.str.startswith('cobra')]
 ```
 
 ### Selecting rows
+
+#### Selecting rows having missing values
+
+```python
+import numpy as np
+df = pd.DataFrame({'col1':[1,2,3,4,np.NaN], 'col2':list('abcab'),  'col3':list('ababa')})
+df[df.isnull().any(axis=1)]
+```
 
 ### Pivoting Tables
 
