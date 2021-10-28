@@ -87,6 +87,14 @@ df = pd.DataFrame({'col1':[1,2,3,4,np.NaN], 'col2':list('abcab'),  'col3':list('
 df[df.isnull().any(axis=1)]
 ```
 
+#### Selecting rows containing a string pattern
+
+```python
+import numpy as np
+df = pd.DataFrame({'col1':[1,2,3,4,np.NaN], 'col2':list('abcab'),  'col3':list('ababa')})
+df[df.col2.str.contains('a')]
+```
+
 ### Pivoting Tables
 
 #### Changing rows to columns
