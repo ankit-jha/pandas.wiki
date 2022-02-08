@@ -115,3 +115,14 @@ df = pd.DataFrame({'Date':['11/8/2011', '04/23/2008', '10/2/2019'],
                    'Cost':[10000, 5000, 15000]})
 df['Date']=df['Date'].apply(pd.to_datetime)
 ```
+
+#### Converting datetime to string
+
+```python
+import pandas as pd
+df = pd.DataFrame({'Date':['11/8/2011', '04/23/2008', '10/2/2019'],
+                   'Event':['Music', 'Poetry', 'Theater'],
+                   'Cost':[10000, 5000, 15000]})
+df['Date']=df['Date'].apply(pd.to_datetime)
+df['Date']=df['Date'].dt.strftime('%m-%d-%Y %H:%M:%S')
+```
