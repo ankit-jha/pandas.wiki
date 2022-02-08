@@ -4,7 +4,7 @@ Welcome to the pandas wiki!
 
 **Press shift + tab + tab to get Help in a Jupyter Notebook**
 
-### Get sample of 10 rows from a pandas data frame
+### Sample 10 rows from a pandas data frame
 
 ```python
 df.sample(10) 
@@ -102,4 +102,16 @@ df[df.col2.str.contains('a')]
 ```python
 df = pd.DataFrame({"A": [1,2,3],"B": [2,4,8], "C": [5,4,8]})
 df.pivot_table(columns=df.index)
+```
+
+### Handling Timestamp columns
+
+#### Converting string to datetime
+
+```python
+import pandas as pd
+df = pd.DataFrame({'Date':['11/8/2011', '04/23/2008', '10/2/2019'],
+                   'Event':['Music', 'Poetry', 'Theater'],
+                   'Cost':[10000, 5000, 15000]})
+df['Date']=df['Date'].apply(pd.to_datetime)
 ```
