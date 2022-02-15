@@ -95,6 +95,14 @@ df = pd.DataFrame({'col1':[1,2,3,4,np.NaN], 'col2':list('abcab'),  'col3':list('
 df[df.col2.str.contains('a')]
 ```
 
+#### Creating categories from a series
+
+```python
+import pandas as pd
+df = pd.DataFrame({'days': [168,180,174,190,170,185,179,181,175,169,182,177,180,171]})
+df['range'] = pd.cut(s.days,3,labels=["Small","Medium","Large"])
+```
+
 ### Pivoting Tables
 
 #### Changing rows to columns
